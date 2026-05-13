@@ -25,6 +25,8 @@ import { EditDepartmentPage, ListDepartmentsPage } from '@/domains/department/pa
 import { ErrorPage, NotFound } from '@/components/errors';
 import { MainLayout } from '@/components/layout';
 import { RoleAndPermission } from '@/domains/role-and-permission/pages';
+import { IssueCertificatePage } from '@/domains/certificate/pages/issue-certificate-page';
+import { VerifyCertificatePage } from '@/domains/certificate/pages/verify-certificate-page';
 
 export const routes = [
   {
@@ -83,6 +85,10 @@ export const routes = [
       { path: 'departments/edit/:id', element: <EditDepartmentPage /> },
       { path: 'notices/recipients', element: <ListNoticeRecipients /> },
       { path: 'notices/recipients/edit/:id', element: <EditNoticeRecipientPage /> },
+      { path: 'certificates/issue', element: <IssueCertificatePage /> },
+      { path: 'certificates/verify', element: <VerifyCertificatePage /> },
+      { path: 'certificates/issue', element: <IssueCertificatePage /> },
+      { path: 'certificates/verify', element: <VerifyCertificatePage /> },
       { path: '*', element: <NotFound /> }
     ]
   },
